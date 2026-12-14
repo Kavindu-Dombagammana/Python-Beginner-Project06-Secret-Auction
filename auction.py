@@ -1,4 +1,10 @@
 import art
+import os
+
+def clear_screen():
+    os.system('cls' if os.name == 'nt' else 'clear')
+
+
 
 print(art.logo)
 
@@ -16,7 +22,7 @@ while run_auction:
     more_bidders = input("Are there any other bidders? Type 'Yes' or 'No'. \n").lower()
     if more_bidders == "no":
         run_auction = False
-    
+    clear_screen()
 # TODO-4: Compare bids in dictionary
 biggest_bid = 0
 bidder_name = ""
